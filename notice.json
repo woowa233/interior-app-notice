@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "notices": [
+    {
+      "id": "example-general-off",
+      "enabled": false,
+      "targetApps": ["paint"],
+      "targetEditions": ["FREE"],
+      "title": "예시 일반 공지",
+      "body": "이 항목은 형식 설명을 위한 비활성 예시입니다. 공개 전 운영자가 실제 문구와 대상을 검토하세요.",
+      "type": "general",
+      "features": [],
+      "maxImpressions": 3,
+      "minimumReimpressionHours": 24,
+      "allowDontShowAgain": true,
+      "priority": 0
+    }
+  ]
+}
