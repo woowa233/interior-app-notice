@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "enabled": false,
+  "enabled": true,
   "notices": [
     {
       "id": "example-general-off",
-      "enabled": false,
+      "enabled": true,
       "targetApps": ["paint"],
       "targetEditions": ["FREE"],
       "title": "예시 일반 공지",
